@@ -31,3 +31,19 @@
 # OS generated files
 .DS_Store
 Thumbs.db
+
+# Third-party Fab environment vendor packs (excluded from public repo per Fab Standard EULA & GitHub LFS quota; restore via Documentation/Environment/ANKURA_Dependency_Restoration_Guide.md)
+Projects/AFTERFIST/Content/Ancient_Pillars/
+Projects/AFTERFIST/Content/ApexNature/
+Projects/AFTERFIST/Content/Desktop_Trees_60/
+Projects/AFTERFIST/Content/MuddyGroundPack/
+Projects/AFTERFIST/Content/Nanite_Plants_Sample_Collection/
+Projects/AFTERFIST/Content/PN_Banana/
+Projects/AFTERFIST/Content/PN_Fern/
+Projects/AFTERFIST/Content/PN_GrassLibrary/
+Projects/AFTERFIST/Content/PN_Pandanus/
+Projects/AFTERFIST/Content/Realistic_Mossy_Rocky_Grass_PBR_Material/
+Projects/AFTERFIST/Content/SandyForestGround03/
+
+# Keep AFTERFIST original procedural boulder OBJ sources tracked
+!Projects/AFTERFIST/Documentation/Environment/GeneratedMeshes/*.obj
